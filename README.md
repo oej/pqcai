@@ -34,6 +34,7 @@ A set of links to documents in reference to the PQC pressure after AI discoverie
 
 ## Open Source
 
+* PQ Atlas: A community-maintained, source-linked catalog of post-quantum cryptography in open-source software: which projects and versions implement which algorithms, and where those implementations can actually be used. https://github.com/alpha-omega-security/pq-atlas
 * Mozilla Blog: Accelerating our post-quantum transition (2026-12-03) https://blog.mozilla.org/en/mozilla/post-quantum-transition/
 
 ## Blogs, articles
