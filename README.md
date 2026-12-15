@@ -26,6 +26,7 @@ A set of links to documents in reference to the PQC pressure after AI discoverie
 * Internet Engineering Task Force (IETF)
   *  RFC 9958: Post-Quantum Cryptography for Engineers (2026-06) https://www.rfc-editor.org/info/rfc9958/
   * Working Group: Post-Quantum Use in Protocols https://datatracker.ietf.org/group/pquip/documents/
+  * RFC 10024: Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3 (2026-08) https://www.rfc-editor.org/info/rfc10024/
 
 
 ## CBOM - Cryptography Bill of Materials
