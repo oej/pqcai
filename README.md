@@ -10,6 +10,7 @@ A set of links to documents in reference to the PQC pressure after AI discoverie
 * ENISA, European Union Agency for CyberSecurity
   * Impact of AI on PQC https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography
   * PQC: Anticipating Threats and preparing the future https://www.enisa.europa.eu/news/enisa-news/post-quantum-cryptography-anticipating-threats-and-preparing-the-future (2022-10-19)
+  * EUCC Guidelines on Cryptography https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en
 
 * __United Kingdom__
   * Post-quantum cryptography (PQC) migration: Strategic Approach (2026-12-09) https://www.security.gov.uk/policy-and-guidance/pqc-migration/pqc-strategic-approach/ 
@@ -25,7 +26,11 @@ A set of links to documents in reference to the PQC pressure after AI discoverie
 * Internet Engineering Task Force (IETF)
   *  RFC 9958: Post-Quantum Cryptography for Engineers (2026-06) https://www.rfc-editor.org/info/rfc9958/
   * Working Group: Post-Quantum Use in Protocols https://datatracker.ietf.org/group/pquip/documents/
-  
+
+
+## CBOM - Cryptography Bill of Materials
+
+* CycloneDX guide to CBOM https://cyclonedx.org/guides/OWASP_CycloneDX-Authoritative-Guide-to-CBOM-en.pdf
 
 ## Open Source
 
