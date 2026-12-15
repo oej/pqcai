@@ -37,6 +37,10 @@ A set of links to documents in reference to the PQC pressure after AI discoverie
 * PQ Atlas: A community-maintained, source-linked catalog of post-quantum cryptography in open-source software: which projects and versions implement which algorithms, and where those implementations can actually be used. https://github.com/alpha-omega-security/pq-atlas
 * Mozilla Blog: Accelerating our post-quantum transition (2026-12-03) https://blog.mozilla.org/en/mozilla/post-quantum-transition/
 
+## General advice
+
+* Patrik Fältström: (In Swedish): Kvantsäker kryptering: det här gör du nu (2026-12-03) https://paftech.se/notes/2004/
+
 ## Blogs, articles
 
 * Apple Just Dropped A 95-Day Ultimatum On P-256 Web Encryption, Forcing Certificate Authorities To Move To A Stronger Standard Or Face Trust Errors ( 2026-12-10) https://wccftech.com/apple-just-dropped-a-95-day-ultimatum-on-p-256-web-encryption-forcing-certificate-authorities-to-move-to-a-stronger-standard-or-face-trust-errors/ 
