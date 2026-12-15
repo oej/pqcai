@@ -45,3 +45,9 @@ A set of links to documents in reference to the PQC pressure after AI discoverie
 ## Blogs, articles
 
 * Apple Just Dropped A 95-Day Ultimatum On P-256 Web Encryption, Forcing Certificate Authorities To Move To A Stronger Standard Or Face Trust Errors ( 2026-12-10) https://wccftech.com/apple-just-dropped-a-95-day-ultimatum-on-p-256-web-encryption-forcing-certificate-authorities-to-move-to-a-stronger-standard-or-face-trust-errors/ 
+
+
+This document was written and edited by Olle E. Johansson
+
+Contributors:
+* Joachim Strömbergson (@secworks)
