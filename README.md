@@ -1,2 +1,36 @@
-# pqcai
+# About the AI pressure on cryptography
+
 A set of links to documents in reference to the PQC pressure after AI discoveries
+
+
+## Authorities
+* Europan Commission
+  * Post-Quantum Cryptography https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography (Updated 2026-11-25)
+  * A Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography (2025-06-23)
+* ENISA, European Union Agency for CyberSecurity
+  * Impact of AI on PQC https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography
+  * PQC: Anticipating Threats and preparing the future https://www.enisa.europa.eu/news/enisa-news/post-quantum-cryptography-anticipating-threats-and-preparing-the-future (2022-10-19)
+
+* __United Kingdom__
+  * Post-quantum cryptography (PQC) migration: Strategic Approach (2026-12-09) https://www.security.gov.uk/policy-and-guidance/pqc-migration/pqc-strategic-approach/ 
+* __Sweden__
+  * Öka takten i övergången till kvantsäker kryptografi (2026-12-03) https://www.ncsc.se/sv/aktuellt/oka-takten-i-overgangen-till-kvantsaker-kryptografi/
+* __United States__
+  * Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities ( 2026-12-02) https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
+  * NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (2026-12-02) https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+  * NSA: Immediate Actions to Push Toward Post-Quantum (2026-12) https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF  
+
+## Standardisation
+
+* Internet Engineering Task Force (IETF)
+  *  RFC 9958: Post-Quantum Cryptography for Engineers (2026-06) https://www.rfc-editor.org/info/rfc9958/
+  * Working Group: Post-Quantum Use in Protocols https://datatracker.ietf.org/group/pquip/documents/
+  
+
+## Open Source
+
+* Mozilla Blog: Accelerating our post-quantum transition (2026-12-03) https://blog.mozilla.org/en/mozilla/post-quantum-transition/
+
+## Blogs, articles
+
+* Apple Just Dropped A 95-Day Ultimatum On P-256 Web Encryption, Forcing Certificate Authorities To Move To A Stronger Standard Or Face Trust Errors ( 2026-12-10) https://wccftech.com/apple-just-dropped-a-95-day-ultimatum-on-p-256-web-encryption-forcing-certificate-authorities-to-move-to-a-stronger-standard-or-face-trust-errors/ 
