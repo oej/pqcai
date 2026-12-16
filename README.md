@@ -41,11 +41,20 @@ A set of links to documents in reference to the PQC pressure after AI discoverie
 ## General advice
 
 * Patrik Fältström: (In Swedish): Kvantsäker kryptering: det här gör du nu (2026-12-03) https://paftech.se/notes/2004/
+* OWASP TLS Cheat Sheet https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html
+
 
 ## Blogs, articles
 
 * Apple Just Dropped A 95-Day Ultimatum On P-256 Web Encryption, Forcing Certificate Authorities To Move To A Stronger Standard Or Face Trust Errors ( 2026-12-10) https://wccftech.com/apple-just-dropped-a-95-day-ultimatum-on-p-256-web-encryption-forcing-certificate-authorities-to-move-to-a-stronger-standard-or-face-trust-errors/ 
 * Schneier on Security: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html
+
+## Other Resources
+
+* Awesome Post-Quantum https://github.com/veorq/awesome-post-quantum
+  A set of links to PQC resources, a must-read
+
+
 
 This document was written and edited by Olle E. Johansson
 
