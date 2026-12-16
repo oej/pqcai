@@ -53,9 +53,10 @@ A set of links to documents in reference to the PQC pressure after AI discoverie
 
 * Awesome Post-Quantum https://github.com/veorq/awesome-post-quantum
   A set of links to PQC resources, a must-read
+* PQCC State of the migration https://pqcc.org/learn-more/state-of-the-migration/
 
 
-
+---
 This document was written and edited by Olle E. Johansson
 
 Contributors:
