@@ -60,6 +60,7 @@ A set of links to documents in reference to the PQC pressure after AI discoverie
 * Apple Just Dropped A 95-Day Ultimatum On P-256 Web Encryption, Forcing Certificate Authorities To Move To A Stronger Standard Or Face Trust Errors ( 2026-12-10) https://wccftech.com/apple-just-dropped-a-95-day-ultimatum-on-p-256-web-encryption-forcing-certificate-authorities-to-move-to-a-stronger-standard-or-face-trust-errors/ 
 * Schneier on Security: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html
 * Filippo Valsorda: What to make of the NSA advisory https://words.filippo.io/nsa-advisory/
+* ORCWG.org: The cybersecurity foundation is shaking because of AI, and it affects us all (2026-12-17) https://orcwg.org/blog/pqc-and-cra/
 
 ## Other Resources
 
