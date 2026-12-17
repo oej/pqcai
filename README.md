@@ -24,10 +24,15 @@ A set of links to documents in reference to the PQC pressure after AI discoverie
 ## Standardisation
 
 * Internet Engineering Task Force (IETF)
-  *  RFC 9958: Post-Quantum Cryptography for Engineers (2026-06) https://www.rfc-editor.org/info/rfc9958/
+  * RFC 9958: Post-Quantum Cryptography for Engineers (2026-06) https://www.rfc-editor.org/info/rfc9958/
   * Working Group: Post-Quantum Use in Protocols https://datatracker.ietf.org/group/pquip/documents/
+  * RFC 9881: Internet X.509 Public Key Infrastructure -- Algorithm Identifiers for the Module-Lattice-Based Digital Signature Algorithm (2026-05) https://www.rfc-editor.org/info/rfc9881/
+  * RFC 9882: Use of the ML-DSA Signature Algorithm in the Cryptographic Message Syntax (2026-05) https://datatracker.ietf.org/doc/rfc9882/
+  * RFC 9814: Use of the SLH-DSA Signature Algorithm in the Cryptographic Message Syntax (2026-05) https://datatracker.ietf.org/doc/rfc9814/
+  * RFC 9909: Internet X.509 Public Key Infrastructure -- Algorithm Identifiers for the Stateless Hash-Based Digital Signature Algorithm (2026-05) https://datatracker.ietf.org/doc/rfc9909/
+  * RFC 9936: Use of ML-KEM in the Cryptographic Message Syntax (2026-05) https://datatracker.ietf.org/doc/rfc9936/
   * RFC 10024: Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3 (2026-08) https://www.rfc-editor.org/info/rfc10024/
-
+  * RFC 10073: Composite Module-Lattice-Based Digital Signature Algorithm (ML-DSA) for Use in X.509 Public Key Infrastructure (2026-11) https://www.rfc-editor.org/info/rfc10073/
 
 ## CBOM - Cryptography Bill of Materials
 
@@ -73,3 +78,6 @@ This document was written and edited by Olle E. Johansson
 
 Contributors:
 * Joachim Strömbergson (@secworks)
+* Tomas Gustavsson (@Keyfactor)
+
+
